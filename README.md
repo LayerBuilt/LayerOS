@@ -1,2 +1,0 @@
-# LayerOS
-LayerBuilt Labs OS
